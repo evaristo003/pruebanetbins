@@ -9,6 +9,6 @@ package javaapplication3;
  * @author nivel
  */
 public class clase3 {
-    //*pineda putero
+    //*pined calvillo
     
 }
