@@ -9,5 +9,5 @@ package javaapplication3;
  * @author nivel
  */
 public class clase1 {
-    
+    //*jota pollo loco
 }
